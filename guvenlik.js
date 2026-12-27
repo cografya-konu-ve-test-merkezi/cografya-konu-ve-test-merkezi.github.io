@@ -2008,7 +2008,4 @@ const STORAGE_KEY = 'akadir_ogrenci_modulleri_v1';
   });
 
   renderPhase();
-  } catch (modErr) {
-    console.error('[akadir Modüller] Başlatma hatası:', modErr);
-  }
 })();
